@@ -1,0 +1,8 @@
+Epoch [150/150], Loss: 0.005175
+Training complete.
+Model loaded from 'pytorch_anomaly_model_high_quality.pth'.
+Evaluating: 100%|██████████| 6/6 [00:02<00:00,  2.26it/s]
+
+--- PERFORMANCE METRICS ---
+SSIM -> Optimal Threshold: 0.119269 | F1-Score: 0.8936 | Accuracy: 0.8193
+L2   -> Optimal Threshold: 0.006428 | F1-Score: 0.9231 | Accuracy: 0.8795
