@@ -1,0 +1,1 @@
+The main goal of the project is to detect anomalies in ex-factory products using autoencoders. For this purpose, an improved autoencoder, a variational autoencoder, and an AlexNet model were used and compared.
